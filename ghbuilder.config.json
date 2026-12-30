@@ -1,0 +1,11 @@
+{
+  "name": "My coffee shop",
+  "packageName": "com.ghbuilder.my_coffee_shop",
+  "webDir": "web",
+  "themeColor": "#2563eb",
+  "externalLinks": "in_app",
+  "outputFormat": "apk",
+  "buildVariant": "release",
+  "encryptAssets": false,
+  "generator": "ghbuilder"
+}
